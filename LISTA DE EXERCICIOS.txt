@@ -1,0 +1,12 @@
+# C Programming Exercises
+
+1. **Hello World**: Write a C program that prints "Hello, World!" to the console.
+2. **Sum of Two Numbers**: Write a C program that takes two numbers as input and outputs their sum.
+3. **Even or Odd**: Write a C program that checks whether a number is even or odd.
+4. **Factorial**: Write a C program that calculates the factorial of a given number.
+5. **Fibonacci Series**: Write a C program that prints the Fibonacci series up to a specified number of terms.
+6. **Prime Number Checker**: Write a C program that checks if a number is prime or not.
+7. **Bubble Sort**: Implement a C program that sorts an array using the bubble sort algorithm.
+8. **Binary Search**: Write a C program to search for an element in a sorted array using binary search.
+9. **Palindrome Checker**: Write a C program that checks if a string is a palindrome.
+10. **File I/O**: Write a C program that reads from a file and writes to another file.
